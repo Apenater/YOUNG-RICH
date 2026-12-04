@@ -23,12 +23,11 @@ Abre http://localhost:3000.
 
 Los partners (XTB y ÉDÉN Studio) y los datos de ÉDÉN están en `lib/content.ts`. Los logos están en `public/partners/` y se enlazan con el campo `logo` de cada partner.
 
-Para poner las fotos de Javier y David, copia las imágenes a `public/` y agrega `photo: "/nombre.jpg"` a cada mentor en `lib/content.ts`.
+Las fotos de Javier y David están en `public/mentors/` y se enlazan con el campo `photo` de cada mentor en `lib/content.ts`.
 
 ## Pendientes
 
 Busca `TODO` en `lib/content.ts`:
 
 - Link de pago y de WhatsApp.
-- Rol, edad, foto y bio de David.
 - Confirmar el año, la zona horaria y las fechas de cada clase (se asumió que la primera es el lunes 4 de enero de 2027 a las 7:45 pm, hora de El Salvador).

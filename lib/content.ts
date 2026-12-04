@@ -10,6 +10,7 @@ export const site = {
   /** Dominio público. Se usa para las URLs absolutas de la portada (WhatsApp, redes). */
   url: "https://young-rich.edenstudio.dev",
   price: "$97",
+  capacity: 50,
   startLabel: "4 de enero",
   // TODO: confirmar año y zona horaria (se asume El Salvador, UTC-6).
   startISO: "2027-01-04T19:45:00-06:00",
@@ -43,9 +44,9 @@ export type ClassItem = {
 };
 
 export const classes: ClassItem[] = [
-  { n: "01", date: "Lun 04 Ene", dateTime: "2027-01-04", title: "Cómo invertir en acciones desde 0", tag: "Acciones · Bolsa", icon: "trend" },
-  { n: "02", date: "Jue 07 Ene", dateTime: "2027-01-07", title: "Cómo comenzar un negocio desde 0", tag: "Emprendimiento", icon: "briefcase" },
-  { n: "03", date: "Lun 11 Ene", dateTime: "2027-01-11", title: "La mentalidad correcta para invertir y los mejores libros", tag: "Mentalidad · Libros", icon: "bookOpen" },
+  { n: "01", date: "Lun 04 Ene", dateTime: "2027-01-04", title: "Cómo tener la mentalidad correcta para invertir", tag: "Mentalidad", icon: "bookOpen" },
+  { n: "02", date: "Jue 07 Ene", dateTime: "2027-01-07", title: "Antes de invertir, crea fuentes de ingresos", tag: "Emprendimiento", icon: "briefcase" },
+  { n: "03", date: "Lun 11 Ene", dateTime: "2027-01-11", title: "Cómo invertir en acciones desde 0", tag: "Acciones · Bolsa", icon: "trend" },
   { n: "04", date: "Jue 14 Ene", dateTime: "2027-01-14", title: "Cómo invertir en criptomonedas", tag: "Criptomonedas", icon: "hexagon" },
   { n: "05", date: "Lun 18 Ene", dateTime: "2027-01-18", title: "Cómo hacer trading desde 0", tag: "Trading", icon: "candles" },
   { n: "06", date: "Jue 21 Ene", dateTime: "2027-01-21", title: "Cómo pagar con criptomonedas y usar tarjetas cripto", tag: "Pagos cripto", icon: "card" },
@@ -60,9 +61,8 @@ export type Social = {
 export type Mentor = {
   name: string;
   role: string;
-  photoLabel: string;
-  /** Ruta en /public, p. ej. "/javier.jpg". Sin foto se muestra un espacio reservado. */
-  photo?: string;
+  /** Ruta en /public, p. ej. "/mentors/javier-portillo.webp". */
+  photo: string;
   chips: string[];
   socials: Social[];
   bio: string[];
@@ -72,7 +72,7 @@ export const mentors: Mentor[] = [
   {
     name: "Javier Portillo",
     role: "Trader · Inversionista · Emprendedor",
-    photoLabel: "Foto · Javier Portillo",
+    photo: "/mentors/javier-portillo.webp",
     chips: ["21 años", "Fundador · JP MENTORY"],
     socials: [
       { network: "TikTok", handle: "@javierportilloo7", href: "https://www.tiktok.com/@javierportilloo7" },
@@ -83,16 +83,16 @@ export const mentors: Mentor[] = [
     ],
   },
   {
-    // TODO: completar rol, edad, foto y bio de David.
     name: "David Barrientos",
-    role: "[Rol de David]",
-    photoLabel: "Foto · David",
-    chips: ["[Edad]", "Tienda TNX"],
+    role: "Emprendedor · Inversionista · Creador de contenido",
+    photo: "/mentors/david-barrientos.webp",
+    chips: ["20 años", "Fundador · TNX y Vitara"],
     socials: [
       { network: "TikTok", handle: "@davusiness", href: "https://www.tiktok.com/@davusiness" },
     ],
     bio: [
-      "[Bio de David: quién es, su experiencia en negocios y cómo nació TNX. El documento todavía no incluye su presentación.]",
+      "Soy emprendedor, inversionista y creador de contenido salvadoreño. Tengo 20 años y fundé marcas como TNX El Salvador y Vitara. Empecé estos negocios con apenas $70.",
+      "Comparto cómo logré el éxito financiero a temprana edad y sin privilegios, con dos ingredientes que marcaron mi camino: educación financiera y mucha pasión.",
     ],
   },
 ];
@@ -112,9 +112,8 @@ export const includes: IncludeItem[] = [
 ];
 
 export const benefits = [
-  "Tienda TNX de David",
-  "Suplementos TNX",
-  "Cursos privados de JP MENTORY",
+  { label: "20 % de descuento", title: "Tienda TNX de David" },
+  { label: "Descuento", title: "Cursos privados de JP MENTORY" },
 ];
 
 export type Partner = {
@@ -179,7 +178,8 @@ export const ticketChecklist = [
   "Material de apoyo",
   "Soporte directo con Javier y David",
   "Libros recomendados",
-  "Descuentos en TNX y JP MENTORY",
+  "20 % de descuento en la tienda TNX",
+  "Descuento en cursos privados de JP MENTORY",
 ];
 
 export const faqs = [

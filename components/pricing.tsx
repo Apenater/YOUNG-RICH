@@ -50,6 +50,9 @@ export function Pricing() {
           </ul>
 
           <div className="flex flex-col gap-5 md:col-start-1 md:row-start-2">
+            <p className="label-mono text-center text-xs text-accent">
+              Solo {site.capacity} cupos disponibles
+            </p>
             <ButtonLink href={site.links.checkout} size="lg" arrow className="w-full">
               Reservar mi cupo
             </ButtonLink>

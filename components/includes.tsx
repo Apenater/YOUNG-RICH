@@ -46,11 +46,11 @@ export function Includes() {
                   Beneficios exclusivos para alumnos
                 </h3>
               </div>
-              <ul className="grid gap-px overflow-hidden rounded-2xl bg-line md:grid-cols-3">
+              <ul className="grid gap-px overflow-hidden rounded-2xl bg-line sm:grid-cols-2">
                 {benefits.map((benefit) => (
-                  <li key={benefit} className="flex flex-col gap-2 bg-ink-3 p-6">
-                    <span className="label-mono text-[11px] text-accent">Descuento</span>
-                    <span className="text-lg font-semibold">{benefit}</span>
+                  <li key={benefit.title} className="flex flex-col gap-2 bg-ink-3 p-6">
+                    <span className="label-mono text-[11px] text-accent">{benefit.label}</span>
+                    <span className="text-lg font-semibold">{benefit.title}</span>
                   </li>
                 ))}
               </ul>

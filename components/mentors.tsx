@@ -35,21 +35,15 @@ function MentorCard({ mentor, delay }: { mentor: Mentor; delay: number }) {
       delay={delay}
       className="flex flex-col overflow-hidden rounded-[28px] border border-paper-line bg-paper-2"
     >
-      <div className="bg-stripes relative grid aspect-[5/4] place-items-center">
-        {mentor.photo ? (
-          <Image
-            src={mentor.photo}
-            alt={mentor.name}
-            fill
-            sizes="(min-width: 1024px) 600px, 100vw"
-            className="object-cover"
-          />
-        ) : (
-          <span className="label-mono rounded-full border border-dashed border-[#4a4b45] px-4 py-2.5 text-xs text-muted">
-            [ {mentor.photoLabel} ]
-          </span>
-        )}
-        <div className="absolute bottom-5 left-5 flex flex-wrap gap-2">
+      <div className="relative aspect-square">
+        <Image
+          src={mentor.photo}
+          alt={mentor.name}
+          fill
+          sizes="(min-width: 1304px) 608px, (min-width: 1024px) calc((100vw - 88px) / 2), (min-width: 640px) calc(100vw - 64px), calc(100vw - 32px)"
+          className="object-cover object-[center_60%]"
+        />
+        <div className="absolute inset-x-5 bottom-5 flex flex-wrap gap-2">
           {mentor.chips.map((chip, i) => (
             <span
               key={chip}
