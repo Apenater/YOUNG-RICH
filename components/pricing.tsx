@@ -29,15 +29,32 @@ export function Pricing() {
           delay={150}
           className="flex flex-col gap-7 rounded-[32px] bg-ink p-8 text-paper shadow-[0_30px_80px_rgb(11_12_10/0.25)] sm:p-10 md:grid md:grid-cols-2 md:items-center md:gap-x-12 lg:flex lg:flex-col lg:items-stretch"
         >
-          <div className="flex flex-wrap items-end gap-4 md:col-start-1 md:row-start-1">
-            <span className="font-display text-[clamp(88px,10vw,140px)] leading-[0.82] tracking-[-0.05em] [font-stretch:112%]">
-              {site.price}
-            </span>
-            <span className="pb-2 text-base leading-snug text-muted">
-              Acceso completo
-              <br />
-              al programa
-            </span>
+          <div className="flex flex-col gap-6 md:col-start-1 md:row-start-1">
+            <dl className="flex flex-col gap-3 text-base">
+              <div className="flex items-baseline justify-between gap-4 text-muted">
+                <dt>Ticket real</dt>
+                <dd className="text-2xl font-semibold line-through">{site.regularPrice}</dd>
+              </div>
+              <div className="flex items-baseline justify-between gap-4">
+                <dt>Ticket con descuento</dt>
+                <dd className="text-2xl font-semibold">{site.discountPrice}</dd>
+              </div>
+            </dl>
+            <div className="flex flex-col gap-4">
+              <p className="label-mono text-xs leading-relaxed text-accent">
+                Ticket para las primeras {site.earlyBirdLimit} personas
+              </p>
+              <div className="flex flex-wrap items-end gap-4">
+                <span className="font-display text-[clamp(88px,10vw,140px)] leading-[0.82] tracking-[-0.05em] text-accent [font-stretch:112%]">
+                  {site.price}
+                </span>
+                <span className="pb-2 text-base leading-snug text-muted">
+                  Acceso completo
+                  <br />
+                  al programa
+                </span>
+              </div>
+            </div>
           </div>
 
           <ul className="flex flex-col gap-3.5 border-t border-line pt-6 md:col-start-2 md:row-span-2 md:row-start-1 md:border-t-0 md:border-l md:pt-0 md:pl-12 lg:border-t lg:border-l-0 lg:pt-6 lg:pl-0">
@@ -50,9 +67,6 @@ export function Pricing() {
           </ul>
 
           <div className="flex flex-col gap-5 md:col-start-1 md:row-start-2">
-            <p className="label-mono text-center text-xs text-accent">
-              Solo {site.capacity} cupos disponibles
-            </p>
             <ButtonLink href={site.links.checkout} size="lg" arrow className="w-full">
               Reservar mi cupo
             </ButtonLink>

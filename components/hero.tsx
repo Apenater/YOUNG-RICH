@@ -1,6 +1,6 @@
 import { Accent, ButtonLink, Container } from "@/components/ui";
 import { Words } from "@/components/words";
-import { site, ticketFacts } from "@/lib/content";
+import { ticketFacts } from "@/lib/content";
 
 export function Hero() {
   return (
@@ -76,13 +76,7 @@ function Ticket() {
 
       <Perforation />
 
-      <div className="flex items-end justify-between gap-4">
-        <div className="flex flex-col gap-1">
-          <span className="label-mono text-[11px] text-subtle">Ticket</span>
-          <span className="font-display text-[72px] leading-[0.85] tracking-[-0.04em] [font-stretch:112%]">
-            {site.price}
-          </span>
-        </div>
+      <div className="flex justify-end">
         <div aria-hidden="true" className="bg-barcode h-[52px] w-32" />
       </div>
     </div>

@@ -9,8 +9,10 @@ export const site = {
   name: "Young & Rich",
   /** Dominio público. Se usa para las URLs absolutas de la portada (WhatsApp, redes). */
   url: "https://young-rich.edenstudio.dev",
+  regularPrice: "$200",
+  discountPrice: "$150",
   price: "$97",
-  capacity: 50,
+  earlyBirdLimit: 50,
   startLabel: "4 de enero",
   // TODO: confirmar año y zona horaria (se asume El Salvador, UTC-6).
   startISO: "2027-01-04T19:45:00-06:00",
@@ -198,10 +200,6 @@ export const faqs = [
   {
     q: "¿Cómo recibo la información del programa?",
     a: "A través de un grupo privado de WhatsApp, donde recibirás toda la información.",
-  },
-  {
-    q: "¿Cuánto cuesta?",
-    a: "El ticket cuesta $97.",
   },
   {
     q: "¿Tendré soporte durante el programa?",
