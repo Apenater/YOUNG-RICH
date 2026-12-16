@@ -29,5 +29,5 @@ Las fotos de Javier y David están en `public/mentors/` y se enlazan con el camp
 
 Busca `TODO` en `lib/content.ts`:
 
-- Link de pago y de WhatsApp.
+- Link de WhatsApp.
 - Confirmar el año, la zona horaria y las fechas de cada clase (se asumió que la primera es el lunes 4 de enero de 2027 a las 7:45 pm, hora de El Salvador).

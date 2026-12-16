@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ui";
+import { site } from "@/lib/content";
 
 const links = [
   { href: "#programa", label: "Programa" },
@@ -29,7 +30,7 @@ export function SiteHeader() {
             </li>
           ))}
         </ul>
-        <ButtonLink href="#ticket" size="sm" arrow className="max-sm:px-4">
+        <ButtonLink href={site.links.checkout} size="sm" arrow className="max-sm:px-4">
           Reservar cupo
         </ButtonLink>
       </nav>

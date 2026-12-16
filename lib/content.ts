@@ -19,8 +19,7 @@ export const site = {
   days: "Lunes y jueves",
   time: "7:45 pm",
   links: {
-    // TODO: reemplazar por el link real de pago.
-    checkout: "#",
+    checkout: "https://pay.n1co.shop/pl/ye1mlSZKR",
     // TODO: reemplazar por el link de WhatsApp (https://wa.me/<número>).
     whatsapp: "#",
   },

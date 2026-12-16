@@ -1,6 +1,6 @@
 import { Accent, ButtonLink, Container } from "@/components/ui";
 import { Words } from "@/components/words";
-import { ticketFacts } from "@/lib/content";
+import { site, ticketFacts } from "@/lib/content";
 
 export function Hero() {
   return (
@@ -25,7 +25,7 @@ export function Hero() {
             className="flex flex-wrap gap-3 motion-safe:animate-rise"
             style={{ animationDelay: "570ms" }}
           >
-            <ButtonLink href="#ticket" arrow className="w-full sm:w-auto">
+            <ButtonLink href={site.links.checkout} arrow className="w-full sm:w-auto">
               Reservar mi cupo
             </ButtonLink>
             <ButtonLink href="#programa" variant="outline" className="w-full font-semibold sm:w-auto">

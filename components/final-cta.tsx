@@ -18,7 +18,7 @@ export function FinalCta() {
           Seis clases para aprender a invertir, emprender y pensar con la mentalidad correcta.
         </Reveal>
         <Reveal delay={320}>
-          <ButtonLink href="#ticket" variant="ink" size="lg" arrow>
+          <ButtonLink href={site.links.checkout} variant="ink" size="lg" arrow>
             Reservar mi cupo
           </ButtonLink>
         </Reveal>
